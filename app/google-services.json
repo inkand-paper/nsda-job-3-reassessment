@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "712831488714",
+    "project_id": "job-3-17a05",
+    "storage_bucket": "job-3-17a05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712831488714:android:ce3848f95bff502010da33",
+        "android_client_info": {
+          "package_name": "com.example.job3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcYRRIWbhrOkUPmGNE3H3eyPApkYsrO1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
